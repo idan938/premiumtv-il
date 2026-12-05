@@ -1,0 +1,111 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="One (Israel) (1080p)" tvg-logo="https://i.imgur.com/hYrP2P0.png" group-title="Asia",One (Israel) (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="i24NEWS עברית HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_he.png" group-title="Asia",i24NEWS עברית HD
+https://i24newshebrew-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
+#EXTINF:-1 tvg-name="וואלה!+ yes תרבות ובידור HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/walla_yes_il.png" group-title="Asia",וואלה!+ yes תרבות ובידור HD
+https://live.wcdn.co.il/yes/prog_index.m3u8
+#EXTINF:-1 tvg-name="כאן 11 FHD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan11.png" group-title="Asia",כאן 11 FHD
+https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="כאן חינוכית 23 FHD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_hinuchit.png" group-title="Asia",כאן חינוכית 23 FHD
+https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="ערוץ הכנסת 99 HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/knesset.png" group-title="Asia",ערוץ הכנסת 99 HD
+https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="ערוץ חדשות 16 HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/channel16.png" group-title="Asia",ערוץ חדשות 16 HD
+https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
+#EXTINF:-1 tvg-name="ערוץ קבלה לעם 66 HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah.png" group-title="Asia",ערוץ קבלה לעם 66 HD
+https://edge1.il.kab.tv/live/tv66-heb-high/playlist.m3u8
+#EXTINF:-1 tvg-name="רשת 13 ערוץ הריאליטי HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/reshet13_reality_il.png" group-title="Asia",רשת 13 ערוץ הריאליטי HD
+https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index.m3u8
+#EXTINF:-1 tvg-name="רשת 13 קומדיה ובידור HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/reshet13_comedy_il.png" group-title="Asia",רשת 13 קומדיה ובידור HD
+https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8
+#EXTINF:-1 tvg-name="רשת 13 – כתוביות ונגישות HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/reshet13.png" group-title="Asia",רשת 13 – כתוביות ונגישות HD
+https://d18b0e6mopany4.cloudfront.net/out/v1/2f2bc414a3db4698a8e94b89eaf2da2a/index.m3u8
+#EXTINF:-1 tvg-name="Economy Channel (1080p)" tvg-logo="https://tv10.co.il/wp-content/uploads/2024/01/logotv10-1.png" group-title="Business",Economy Channel (1080p)
+https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Comedy Channel (1080p)" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fc0d8109a18a4db3b585f154d32bd5b1/version/93/width/288/height/153/" group-title="Entertainment",Comedy Channel (1080p)
+https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
+#EXTINF:-1 tvg-name="Vacation Channel" tvg-logo="https://static.g-cdn.app/streams/vacation-channel-il-hd.png" group-title="Entertainment",Vacation Channel
+https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index_2.m3u8
+#EXTINF:-1 tvg-name="Channel 14" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/israel/channel14-il.png" group-title="International",Channel 14
+https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Channel 16 (1080p)" tvg-logo="https://ch16israel.vod.immergo.tv/ch16israel/uploaded/bfbd4781-67a7-437e-8f7e-898a5cbc4ab4.png" group-title="International",Channel 16 (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Foody (1080p)" tvg-logo="https://images.open-epg.com/18748363.png" group-title="International",Foody (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Kan 11 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" group-title="International",Kan 11 (1080p)
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Makan 33" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/israel/makan33-il.png" group-title="International",Makan 33
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="One Doco (1080p)" tvg-logo="https://images.open-epg.com/18748370.png" group-title="International",One Doco (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="One Edge (1080p)" tvg-logo="https://images.open-epg.com/x1761.png" group-title="International",One Edge (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Reshet 13" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/israel/reshet13-il.png" group-title="International",Reshet 13
+https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
+#EXTINF:-1 tvg-name="Viva Istanbul (1080p)" tvg-logo="https://cdn.epg.one/img2/88006.png" group-title="International",Viva Istanbul (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="כאן 11 – כתוביות" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan11_subs.png" group-title="International",כאן 11 – כתוביות
+https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11_subs/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Arutz HaYeladim (720p)" tvg-logo="https://i.imgur.com/n1KusFW.png" group-title="Kids",Arutz HaYeladim (720p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Junior (720p)" tvg-logo="https://i.imgur.com/w8fYTnw.png" group-title="Kids",Junior (720p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Reality Channel" tvg-logo="https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png" group-title="Lifestyle",Reality Channel
+https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8
+#EXTINF:-1 tvg-name="Music IL (720p)" tvg-logo="https://i.imgur.com/tTVOc31.png" group-title="Music",Music IL (720p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="הרדיו הטוב 106.4FM (The Best Radio)" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_best_1064.png" group-title="Music",הרדיו הטוב 106.4FM (The Best Radio)
+https://cdna.streamgates.net/TheBest/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Channel 9 (Israel) (1080p)" tvg-logo="https://i.imgur.com/pttM3KQ.png" group-title="News",Channel 9 (Israel) (1080p)
+https://contact.gostreaming.tv/Con-11/index.m3u8
+#EXTINF:-1 tvg-name="i24NEWS Hebrew (1080p)" tvg-logo="https://www.i24news.tv/images/favicon.png" group-title="News",i24NEWS Hebrew (1080p)
+https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-name="וואלה!+ חדשות – שידור חי HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/walla_news_il.png" group-title="Online TV",וואלה!+ חדשות – שידור חי HD
+https://live.wcdn.co.il/news/prog_index.m3u8
+#EXTINF:-1 tvg-name="ערוץ הטיולים HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/travel_channel_il.png" group-title="Online TV",ערוץ הטיולים HD
+https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8
+#EXTINF:-1 tvg-name="Jai TV – טלוויזיה יהודית וישראלית" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/jaitv_il.png" group-title="Other",Jai TV – טלוויזיה יהודית וישראלית
+https://vivo.solumedia.com:19360/jaitv/jaitv.m3u8
+#EXTINF:-1 tvg-name="Ynet Live 2 – שידורי חדשות" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ynet_live_2_il.png" group-title="Other",Ynet Live 2 – שידורי חדשות
+https://ynet-live-02.ynet-pic1.yit.co.il/ynet/live.m3u8
+#EXTINF:-1 tvg-name="ynet Live" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ynet_live.png" group-title="Other",ynet Live
+https://ynet-live-01.ynet-pic1.yit.co.il/ynet/live.m3u8
+#EXTINF:-1 tvg-name="הכותל המערבי – שידור חי 24/7 HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kotel_live_il.png" group-title="Other",הכותל המערבי – שידור חי 24/7 HD
+https://cdn1.cast-tv.com/23595/Live_Kotel3_ABR/playlist.m3u8
+#EXTINF:-1 tvg-name="הרדיו הראשון 89.1FM – וידאו חי" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_891_video_il.png" group-title="Other",הרדיו הראשון 89.1FM – וידאו חי
+https://cdn.cybercdn.live/Pervoia/Video/playlist.m3u8
+#EXTINF:-1 tvg-name="ערוץ הכנסת – נגיש" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/knesset_access.png" group-title="Other",ערוץ הכנסת – נגיש
+https://kneset.gostreaming.tv/p2-Accessibility/_definst_/myStream/index.m3u8
+#EXTINF:-1 tvg-name="ערוץ הכנסת – שפת הסימנים ונגישות" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/knesset_subs_il.png" group-title="Other",ערוץ הכנסת – שפת הסימנים ונגישות
+https://kneset.gostreaming.tv/p2-Accessibility/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="רדיו לב המדינה 91FM – וידאו חי" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_91fm_video_il.png" group-title="Other",רדיו לב המדינה 91FM – וידאו חי
+https://cdn.cybercdn.live/Lev_Hamedina/Video/playlist.m3u8
+#EXTINF:-1 tvg-name="רדיוס 100FM – אולפן וידאו HD" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_video.png" group-title="Other",רדיוס 100FM – אולפן וידאו HD
+https://cdn.cybercdn.live/Radios_100FM/Video/playlist.m3u8
+#EXTINF:-1 tvg-name="Hidabroot (1080p)" tvg-logo="https://i.imgur.com/CTH4Hu2.png" group-title="Religious",Hidabroot (1080p)
+https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
+#EXTINF:-1 tvg-name="Kabbalah for the People Israel (504p) [Not 24/7]" tvg-logo="https://i.imgur.com/VxAHOgr.png" group-title="Religious",Kabbalah for the People Israel (504p) [Not 24/7]
+https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
+#EXTINF:-1 tvg-name="Shelanu.TV (720p)" tvg-logo="https://i.imgur.com/UVz2Ojq.png" group-title="Religious",Shelanu.TV (720p)
+https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8
+#EXTINF:-1 tvg-name="Viva Telenovelas (1080p)" tvg-logo="https://static.g-cdn.app/streams/viva-il.png" group-title="Series",Viva Telenovelas (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="5Gold (1080p)" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports",5Gold (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="5Live (1080p)" tvg-logo="https://i.imgur.com/0yr3yvd.png" group-title="Sports",5Live (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="5Max (1080p)" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-title="Sports",5Max (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="5Plus (1080p)" tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-title="Sports",5Plus (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="5Sport" tvg-logo="https://i.imgur.com/dRVsB89.png" group-title="Sports",5Sport
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="5Sport 4K (1080p)" tvg-logo="https://i.imgur.com/Msfhpqd.png" group-title="Sports",5Sport 4K (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="5Stars (1080p)" tvg-logo="https://i.imgur.com/IQtAKIa.png" group-title="Sports",5Stars (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="One 2 (1080p)" tvg-logo="https://i.imgur.com/JQLhYEs.png" group-title="Sports",One 2 (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Sport5" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sport5-israel.png" group-title="Sports",Sport5
+https://rgelive.akamaized.net/hls/live/2043095/live3/playlist.m3u8
